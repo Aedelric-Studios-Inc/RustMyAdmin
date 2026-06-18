@@ -1,0 +1,25 @@
+{
+  "site_title": "ÆÐELRIC STUDIOS",
+  "tagline": "Build. Secure. Ship.",
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Games", "href": "/games" },
+    { "label": "Products", "href": "/products" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "slug": "index",
+      "status": "published",
+      "hero_title": "ÆÐELRIC STUDIOS",
+      "hero_subtitle": "Independent software, games, and security-focused infrastructure.",
+      "body_markdown": "Welcome to the Rust-powered backend.",
+      "seo_title": "ÆÐELRIC STUDIOS",
+      "seo_description": "Games, software, and secure web infrastructure."
+    }
+  ],
+  "updated_by": "seed",
+  "updated_at": "unix:0"
+}

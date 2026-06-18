@@ -1,0 +1,33 @@
+[package]
+name = "rust_my_admin"
+version = "1.0"
+edition = "2021"
+authors = ["ÆÐELRIC STUDIOS, Inc."]
+description = "Rust/Axum database administration dashboard inspired by phpMyAdmin, renamed RustMyAdmin."
+license = "Apache 2"
+
+[dependencies]
+anyhow = "1"
+axum = { version = "0.7", features = ["macros"] }
+tokio = { version = "1", features = ["full"] }
+tower-http = { version = "0.5", features = ["fs", "trace", "compression-full", "set-header", "timeout"] }
+tower = "0.5"
+http = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "mysql", "macros", "chrono", "uuid"] }
+figment = { version = "0.10", features = ["env", "toml"] }
+askama = "0.12"
+argon2 = "0.5"
+rand_core = "0.6"
+tower-sessions = "0.12"
+thiserror = "1"
+html-escape = "0.2"
+uuid = { version = "1", features = ["v4", "serde"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
