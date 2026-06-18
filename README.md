@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # RustMyAdmin
 
 RustMyAdmin is a lean Rust/Axum backend that replaces the useful admin workflows from phpMyAdmin/WordPress without carrying over the bloat of a full PHP CMS stack.
